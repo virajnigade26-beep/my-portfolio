@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<!-- saved from url=(0022)http://localhost:8080/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal developer portfolio of Viraj Nigade — Web Developer, Software Developer, and First Year B.Tech CSBS Engineering Student from Kolhapur, Maharashtra, India.">
+  <title>Viraj Nigade | Web Developer &amp; Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="./Viraj Nigade _ Web Developer &amp; Software Developer_files/css2" rel="stylesheet">
+  <link rel="stylesheet" href="./Viraj Nigade _ Web Developer &amp; Software Developer_files/style.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="preloader" class="preloader is-hidden" aria-hidden="true">
+    <div class="preloader__inner">
+      <div class="preloader__logo">VN</div>
+      <div class="preloader__bar">
+        <span class="preloader__progress"></span>
+      </div>
+      <p class="preloader__text">Initializing Portfolio...</p>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div id="scroll-progress-bar" class="scroll-progress__bar" style="width: 0%;"></div>
+  </div>
+
+  <!-- Ambient Animated Background -->
+  <canvas id="bg-canvas" class="bg-canvas" aria-hidden="true" width="1912" height="948"></canvas>
+  <div class="bg-orbs" aria-hidden="true">
+    <span class="orb orb--purple"></span>
+    <span class="orb orb--blue"></span>
+    <span class="orb orb--cyan"></span>
+  </div>
+
+  <!-- Navigation Bar -->
+  <header id="navbar" class="navbar">
+    <div class="container navbar__inner">
+      <a href="http://localhost:8080/#home" class="brand" aria-label="Viraj Nigade Home">
+        <span class="brand__badge">VN</span>
+        <span class="brand__name">Viraj Nigade</span>
+      </a>
+
+      <nav class="nav" id="nav-menu" aria-label="Primary Navigation">
+        <a href="http://localhost:8080/#home" class="nav__link active">Home</a>
+        <a href="http://localhost:8080/#about" class="nav__link">About</a>
+        <a href="http://localhost:8080/#skills" class="nav__link">Skills</a>
+        <a href="http://localhost:8080/#services" class="nav__link">What I Do</a>
+        <a href="http://localhost:8080/#projects" class="nav__link">Projects</a>
+        <a href="http://localhost:8080/#journey" class="nav__link">Journey</a>
+        <a href="http://localhost:8080/#contact" class="nav__link nav__link--cta">Contact</a>
+      </nav>
+
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section id="home" class="hero section">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="status-pill reveal is-visible">
+            <span class="status-pill__dot" aria-hidden="true"></span>
+            <span>B.Tech CSBS · Kolhapur, Maharashtra, India</span>
+          </div>
+
+          <p class="hero__name-wrap reveal is-visible">
+            <span class="hero__greeting">Hello, I'm</span>
+            <span class="hero__name" data-text="Viraj Nigade">Viraj Nigade</span>
+          </p>
+
+          <h1 class="hero__title reveal is-visible">
+            Turning Ideas Into <span class="gradient-text">Digital Experiences.</span>
+          </h1>
+
+          <p class="hero__subtitle reveal is-visible">
+            Aspiring Software Developer | Web Developer | Tech Enthusiast
+          </p>
+
+          <div class="hero__actions reveal is-visible">
+            <a href="http://localhost:8080/#projects" class="btn btn--primary">
+              <span>Explore My Work</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4 10h12m-5-5l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </a>
+            <a href="http://localhost:8080/#contact" class="btn btn--glass">
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <div class="hero__meta reveal is-visible">
+            <div class="meta-chip">
+              <span class="meta-chip__label">Role</span>
+              <span class="meta-chip__value">Web &amp; Software Developer</span>
+            </div>
+            <div class="meta-chip">
+              <span class="meta-chip__label">Degree</span>
+              <span class="meta-chip__value">First Year B.Tech (2026–27)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Original Rotating Portrait Canvas Stage -->
+        <div class="hero__visual reveal is-visible">
+          <div class="portrait-card" id="portrait-card" data-tilt="">
+            <div class="portrait-card__glow" aria-hidden="true"></div>
+            <div class="portrait-card__frame">
+              <canvas id="hero-portrait-canvas" aria-label="Rotating portrait of Viraj Nigade" width="434" height="478"></canvas>
+              <img id="hero-portrait-fallback" src="./Viraj Nigade _ Web Developer &amp; Software Developer_files/ezgif-frame-120.jpg" alt="Viraj Nigade" class="portrait-card__fallback">
+            </div>
+            <div class="portrait-card__hud">
+              <div class="hud-badge">
+                <span class="hud-badge__dot" aria-hidden="true"></span>
+                <span>Interactive 360° Portrait · Scroll or Move Pointer</span>
+              </div>
+              <button type="button" id="portrait-spin-btn" class="hud-action" title="Toggle gentle rotation">
+                Auto Rotate
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="http://localhost:8080/#about" class="scroll-cue" aria-label="Scroll down to About section">
+        <span class="scroll-cue__mouse"></span>
+        <span class="scroll-cue__label">Scroll to explore</span>
+      </a>
+    </section>
+
+    <!-- 2. ABOUT ME -->
+    <section id="about" class="section about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 / About Me</span>
+          <h2 class="section-title">Crafting Code With <span class="gradient-text">Curiosity &amp; Purpose</span></h2>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__media glass-card reveal" data-tilt="">
+            <img src="./Viraj Nigade _ Web Developer &amp; Software Developer_files/ezgif-frame-120.jpg" alt="Portrait of Viraj Nigade" class="about__photo">
+            <div class="about__photo-caption">
+              <strong>Viraj Nigade</strong>
+              <span>Web Developer | Software Developer</span>
+            </div>
+          </div>
+
+          <div class="about__content glass-card reveal">
+            <p class="about__lead">
+              Hi, I'm Viraj Nigade, a passionate Computer Science and Business Systems engineering student with a strong interest in Web Development and Software Development. I enjoy transforming creative ideas into functional digital experiences. I am continuously learning programming, exploring modern technologies and building projects to improve my technical skills.
+            </p>
+
+            <div class="about__facts">
+              <div class="fact-item">
+                <span class="fact-item__label">Location</span>
+                <span class="fact-item__value">Kolhapur, Maharashtra, India</span>
+              </div>
+              <div class="fact-item">
+                <span class="fact-item__label">Email</span>
+                <a href="mailto:virajnigade26@gmail.com" class="fact-item__value fact-item__link">virajnigade26@gmail.com</a>
+              </div>
+              <div class="fact-item">
+                <span class="fact-item__label">Department</span>
+                <span class="fact-item__value">Computer Science &amp; Business Systems (CSBS)</span>
+              </div>
+              <div class="fact-item">
+                <span class="fact-item__label">Institute</span>
+                <span class="fact-item__value">Tatyasaheb Kore Institute of Engineering and Technology</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TECHNICAL SKILLS -->
+    <section id="skills" class="section skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 / Technical Skills</span>
+          <h2 class="section-title">Tools, Languages &amp; <span class="gradient-text">Foundations</span></h2>
+          <p class="section-subtitle">
+            Honest snapshot of my core programming skills, frontend strengths, and backend technologies I am actively learning.
+          </p>
+        </div>
+
+        <div class="skills__grid">
+          <!-- Programming -->
+          <article class="skill-card glass-card reveal" data-tilt="">
+            <div class="skill-card__header">
+              <span class="skill-card__icon" aria-hidden="true">C</span>
+              <div>
+                <h3>Programming</h3>
+                <p>Core logic &amp; problem solving</p>
+              </div>
+            </div>
+            <div class="skill-list">
+              <div class="skill-bar" data-progress="72">
+                <div class="skill-bar__top">
+                  <span>C Programming</span>
+                  <span class="skill-bar__level">Foundational</span>
+                </div>
+                <div class="skill-bar__track"><span class="skill-bar__fill"></span></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Frontend Development -->
+          <article class="skill-card glass-card reveal" data-tilt="">
+            <div class="skill-card__header">
+              <span class="skill-card__icon" aria-hidden="true">&lt;/&gt;</span>
+              <div>
+                <h3>Frontend Development</h3>
+                <p>Responsive, interactive UIs</p>
+              </div>
+            </div>
+            <div class="skill-list">
+              <div class="skill-bar" data-progress="82">
+                <div class="skill-bar__top">
+                  <span>HTML5</span>
+                  <span class="skill-bar__level">Strong</span>
+                </div>
+                <div class="skill-bar__track"><span class="skill-bar__fill"></span></div>
+              </div>
+              <div class="skill-bar" data-progress="78">
+                <div class="skill-bar__top">
+                  <span>CSS3</span>
+                  <span class="skill-bar__level">Strong</span>
+                </div>
+                <div class="skill-bar__track"><span class="skill-bar__fill"></span></div>
+              </div>
+              <div class="skill-bar" data-progress="68">
+                <div class="skill-bar__top">
+                  <span>JavaScript</span>
+                  <span class="skill-bar__level">Intermediate</span>
+                </div>
+                <div class="skill-bar__track"><span class="skill-bar__fill"></span></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Backend Development -->
+          <article class="skill-card glass-card reveal" data-tilt="">
+            <div class="skill-card__header">
+              <span class="skill-card__icon" aria-hidden="true">{ }</span>
+              <div>
+                <h3>Backend Development</h3>
+                <p>Server-side &amp; data fundamentals</p>
+              </div>
+            </div>
+            <div class="skill-list">
+              <div class="skill-bar" data-progress="45">
+                <div class="skill-bar__top">
+                  <span>Node.js</span>
+                  <span class="skill-bar__badge">Learning</span>
+                </div>
+                <div class="skill-bar__track"><span class="skill-bar__fill"></span></div>
+              </div>
+              <div class="skill-bar" data-progress="45">
+                <div class="skill-bar__top">
+                  <span>Python</span>
+                  <span class="skill-bar__badge">Learning</span>
+                </div>
+                <div class="skill-bar__track"><span class="skill-bar__fill"></span></div>
+              </div>
+              <div class="skill-bar" data-progress="40">
+                <div class="skill-bar__top">
+                  <span>SQL &amp; Database Fundamentals</span>
+                  <span class="skill-bar__badge">Learning</span>
+                </div>
+                <div class="skill-bar__track"><span class="skill-bar__fill"></span></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tools -->
+          <article class="skill-card glass-card reveal" data-tilt="">
+            <div class="skill-card__header">
+              <span class="skill-card__icon" aria-hidden="true">⚙</span>
+              <div>
+                <h3>Tools &amp; Workflow</h3>
+                <p>Development &amp; productivity</p>
+              </div>
+            </div>
+            <div class="skill-list">
+              <div class="skill-bar" data-progress="65">
+                <div class="skill-bar__top">
+                  <span>Git</span>
+                  <span class="skill-bar__level">Practical</span>
+                </div>
+                <div class="skill-bar__track"><span class="skill-bar__fill"></span></div>
+              </div>
+              <div class="skill-bar" data-progress="68">
+                <div class="skill-bar__top">
+                  <span>GitHub</span>
+                  <span class="skill-bar__level">Practical</span>
+                </div>
+                <div class="skill-bar__track"><span class="skill-bar__fill"></span></div>
+              </div>
+              <div class="skill-bar" data-progress="80">
+                <div class="skill-bar__top">
+                  <span>Visual Studio Code</span>
+                  <span class="skill-bar__level">Daily Driver</span>
+                </div>
+                <div class="skill-bar__track"><span class="skill-bar__fill"></span></div>
+              </div>
+              <div class="skill-bar" data-progress="74">
+                <div class="skill-bar__top">
+                  <span>AI Development Tools</span>
+                  <span class="skill-bar__level">Practical</span>
+                </div>
+                <div class="skill-bar__track"><span class="skill-bar__fill"></span></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. WHAT I DO -->
+    <section id="services" class="section services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 / What I Do</span>
+          <h2 class="section-title">How I <span class="gradient-text">Build &amp; Create</span></h2>
+        </div>
+
+        <div class="services__grid">
+          <article class="service-card glass-card reveal" data-tilt="">
+            <div class="service-card__num">01</div>
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="4" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.7"></rect>
+                <path d="M8 20h8M12 18v2M7 9l3 2.5L7 14m5 0h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </div>
+            <h3>Web Development</h3>
+            <p>Modern, responsive and user-friendly websites.</p>
+          </article>
+
+          <article class="service-card glass-card reveal" data-tilt="">
+            <div class="service-card__num">02</div>
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"></path>
+                <path d="M12 12l8-4.5M12 12v9M12 12L4 7.5" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"></path>
+              </svg>
+            </div>
+            <h3>Software Development</h3>
+            <p>Programming, logical thinking and software solutions.</p>
+          </article>
+
+          <article class="service-card glass-card reveal" data-tilt="">
+            <div class="service-card__num">03</div>
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path>
+                <circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.7"></circle>
+              </svg>
+            </div>
+            <h3>Creative Technology</h3>
+            <p>Exploring AI, innovative ideas and modern technologies.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. MY PROJECTS -->
+    <section id="projects" class="section projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 / My Projects</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Work &amp; Builds</span></h2>
+          <p class="section-subtitle">
+            Selected projects showcasing my frontend craft, design sense, and foundational programming practice. Links below are editable placeholders ready for your live repositories.
+          </p>
+        </div>
+
+        <div class="projects__grid">
+          <!-- Project 1 -->
+          <article class="project-card glass-card reveal" data-tilt="">
+            <div class="project-card__media">
+              <img src="./Viraj Nigade _ Web Developer &amp; Software Developer_files/project-1.jpg" alt="Personal Portfolio Website preview" loading="lazy">
+            </div>
+            <div class="project-card__body">
+              <h3>Personal Portfolio Website</h3>
+              <p>A modern personal portfolio showcasing my skills, projects and professional journey.</p>
+              <div class="project-card__tags">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Node.js</span>
+              </div>
+              <div class="project-card__actions">
+                <a href="http://localhost:8080/#home" class="btn btn--small btn--primary" data-project-link="portfolio-demo">Live Demo</a>
+                <a href="http://localhost:8080/#contact" class="btn btn--small btn--glass" data-placeholder-link="Add your GitHub repository URL in js/config.js" data-project-link="portfolio-github">GitHub (Placeholder)</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card glass-card reveal" data-tilt="">
+            <div class="project-card__media">
+              <img src="./Viraj Nigade _ Web Developer &amp; Software Developer_files/project-2.svg" alt="Laxmi Sarees Website preview" loading="lazy">
+            </div>
+            <div class="project-card__body">
+              <h3>Laxmi Sarees Website</h3>
+              <p>A stylish saree shopping website with an attractive product presentation.</p>
+              <div class="project-card__tags">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Responsive UI</span>
+              </div>
+              <div class="project-card__actions">
+                <a href="http://localhost:8080/#contact" class="btn btn--small btn--primary" data-placeholder-link="Add your Laxmi Sarees Live De
